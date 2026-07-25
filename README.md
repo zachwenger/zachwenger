@@ -46,5 +46,5 @@ public, and ship vanilla web apps on the side.
 
 ## Reach me
 
-- LinkedIn: [zachary-wenger](https://www.linkedin.com/in/zachary-wenger-5a2336319/)
+- LinkedIn: [zachwenger](https://www.linkedin.com/in/zachwenger/)
 - Email: zachwenger.dev@gmail.com
