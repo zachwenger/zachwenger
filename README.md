@@ -39,8 +39,7 @@ public, and ship vanilla web apps on the side.
 ## Currently
 
 - Studying for CompTIA Security+ (SY0-701)
-- Building out an Active Directory lab with Splunk for detection engineering
-- Documenting every lab + project with detection rules + MITRE mappings — the work I want to be doing in a SOC seat, made visible
+- Growing a vendor-agnostic Sigma detection rule library (5 rules live across honeypot + homelab-pentest-v1, more in progress)
 
 ---
 
