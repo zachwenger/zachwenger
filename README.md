@@ -1,7 +1,7 @@
 # `● Zach Wenger`
 
 19 · San Diego · cybersecurity student at SD City College.
-SOC analyst track. Currently studying for **CompTIA Security+**.
+SOC analyst track. **CompTIA Security+ (SY0-701) certified.**
 
 I build security tools, run my own lab work, document everything in
 public, and ship vanilla web apps on the side.
@@ -38,7 +38,8 @@ public, and ship vanilla web apps on the side.
 
 ## Currently
 
-- Studying for CompTIA Security+ (SY0-701)
+- **CompTIA Security+ (SY0-701) — certified September 2026**
+- Building a detection-as-code SIEM lab (Sigma → Splunk, CI-validated) — Wenger Motors, going public soon
 - Growing a vendor-agnostic Sigma detection rule library (5 rules live across honeypot + homelab-pentest-v1, more in progress)
 
 ---
