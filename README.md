@@ -12,6 +12,7 @@ public, and ship vanilla web apps on the side.
 
 | Project | What it is |
 |---|---|
+| [**splunk-ad-lab**](https://github.com/zachwenger/splunk-ad-lab) | Windows AD + Splunk SIEM lab run as detection-as-code. 5 attacks, 5 Sigma rules, full evidence chain (attack → raw log → rule → alert → analyst disposition) for each, CI-validated Sigma→SPL pipeline. |
 | [**honeypot**](https://github.com/zachwenger/honeypot) | Multi-port Python honeypot on AWS EC2 — captured live botnet traffic in <60s. Includes Sigma detection rules + MITRE ATT&CK mapping. |
 | [**homelab-pentest-v1**](https://github.com/zachwenger/homelab-pentest-v1) | Full kill-chain pentest on an isolated Kali → Windows lab, exploiting EternalBlue (MS17-010). Includes blue-team Sigma rules + remediation playbook. |
 | [**password-manager**](https://github.com/zachwenger/password-manager) | Local-first AES-encrypted vault with proper threat model. Built to understand crypto primitives, not to compete with Bitwarden. |
@@ -28,7 +29,7 @@ public, and ship vanilla web apps on the side.
 
 ## Stack
 
-**Cybersecurity** — Python · Nmap · Metasploit · Wireshark · Kali Linux · VirtualBox · AWS · Sigma · MITRE ATT&CK
+**Cybersecurity** — Python · Nmap · Metasploit · Wireshark · Kali Linux · VirtualBox · AWS · Splunk · Active Directory · Sigma · MITRE ATT&CK
 
 **Web** — Vanilla JS / HTML / CSS · Next.js · Supabase · Stripe · Service Workers · CSP hardening
 
@@ -39,8 +40,8 @@ public, and ship vanilla web apps on the side.
 ## Currently
 
 - **CompTIA Security+ (SY0-701) — certified September 2026**
-- Building a detection-as-code SIEM lab (Sigma → Splunk, CI-validated) — Wenger Motors, going public soon
-- Growing a vendor-agnostic Sigma detection rule library (5 rules live across honeypot + homelab-pentest-v1, more in progress)
+- Shipped a 5-detection Splunk SIEM lab as detection-as-code (Sigma → SPL, CI-validated) — Wenger Motors
+- Growing a vendor-agnostic Sigma detection rule library (10 rules live across all projects)
 
 ---
 
